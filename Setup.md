@@ -8,12 +8,12 @@ Either compile the executable yourself, [or download the JARs here](https://gith
 3. Create a new folder with name `data`, and copy-paste all the files from `data` into that directory and configure it how you like
 4. Set up an SQL database with `userinfo` with the following columns:
 ```
-id
-cacheUsername
-lastRefresh
-lastProfileScan
-lastAvatarURL
-lastBannerURL
+id (integer)
+cacheUsername (string)
+lastRefresh (integer)
+lastProfileScan (integer)
+lastAvatarURL (string)
+lastBannerURL (string)
 ```
 5. Create your bot, and get it's token from here in [discord's developer portal](https://discord.com/developers/applications/)
 6. Create a new file: `data/keys.properties` and paste the following into it, and then run.
