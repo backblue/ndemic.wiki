@@ -2,7 +2,7 @@ Set up this bot to run on your own is dependent on the version.
 # v0.6.0 
 Compile the executable yourself. **Requires Java 21**
 1. Create your bot, and get it's token from here in [discord's developer portal](https://discord.com/developers/applications/) and keep record of the token.
-2. Clone the repository and navigate to the root directory of the project. Use `mvn clean build` to build an executable.
+2. Clone the repository and navigate to the root directory of the project. Use `mvn clean compile package` to build an executable.
 3. Move your executable jar to the directory of your choice (an empty is preferred).
 4. Create a new folder with name `data` in root directory. Copy-paste `modules.json`, `settings.json` and `tasks.json` into that directory, and configure them as you wish.
 <br> **It is highly recommended `settings.json` be configurated before you move onto the next step**
@@ -44,7 +44,7 @@ Any keys with the prefix `BSKY_` is not required if module `bSkyTracker` is not 
 
 Either compile the executable yourself, [or download the JARs here](https://github.com/backblue/ndemic/releases/). **Requires Java 21**
 
-1. Clone the repository and navigate to the root directory of the project. Then compile with `mvn clean build`.
+1. Clone the repository and navigate to the root directory of the project. Then compile with `mvn clean compile package`.
 2. Move your executable jar to the directory of your choice (an empty is preferred).
 3. Create a new folder with name `data`, and copy-paste all the files from `data` into that directory and configure it how you like
 4. Set up an SQL database with `userinfo` with the following columns:
