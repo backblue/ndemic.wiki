@@ -1,5 +1,5 @@
 Set up this bot to run on your own is dependent on the version.
-# v0.6.0 
+## v0.6.0 
 Compile the executable yourself. **Requires Java 21**
 1. Create your bot, and get it's token from here in [discord's developer portal](https://discord.com/developers/applications/) and keep record of the token.
 2. Clone the repository and navigate to the root directory of the project. Use `mvn clean compile package` to build an executable.
