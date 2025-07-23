@@ -40,6 +40,8 @@ Any keys with the prefix `BSKY_` is not required if module `bSkyTracker` is not 
 **Create a new file `imageScan.json`**, and paste this into it:
 ```{}```
 
+8. Optional: If you want to show off some "new features" when `/uptime` is ran, create a new file: `data/news.txt`, and any text in that file will be added to a non-inline field named "What's New"
+
 ## v0.5.x (and earlier)
 
 Either compile the executable yourself, [or download the JARs here](https://github.com/backblue/ndemic/releases/). **Requires Java 21**
