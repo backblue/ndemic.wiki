@@ -30,6 +30,8 @@ BSKY_PASSWORD=
 BSKY_REFRESH_MINS=
 #BSKY_FOOTER_TEXT=
 #BSKY_FOOTER_ICON=
+REDDIT_AGENT=<windows:org.backblue.ndemicBot:[version]> (by /u/[your reddit user])
+
 ``` 
 `AZURE_SAFETY_ENDPOINT` and `AZURE_SAFETY_KEY` is not required if module `profileScanning`/`messageScanning` is not enabled.<br>
 Any keys with the prefix `BSKY_` is not required if module `bSkyTracker` is not enabled.
@@ -110,5 +112,4 @@ AZURE_SAFETY_ENDPOINT=
 AZURE_SAFETY_KEY=
 JDBC=
 GOOGLE_SAFE_BROWSING_KEY_ENDPOINT=
-REDDIT_AGENT=<windows:org.backblue.ndemicBot:[version]> (by /u/[your reddit user])
 ``` 
