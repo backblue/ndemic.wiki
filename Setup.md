@@ -110,4 +110,5 @@ AZURE_SAFETY_ENDPOINT=
 AZURE_SAFETY_KEY=
 JDBC=
 GOOGLE_SAFE_BROWSING_KEY_ENDPOINT=
+REDDIT_AGENT=<windows:org.backblue.ndemicBot:[version]> (by /u/[your reddit user])
 ``` 
