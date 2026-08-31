@@ -1,6 +1,14 @@
 Set up this bot to run on your own is dependent on the version.
 
-## Latest
+## Since 1.1.1
+1. [Download the latest executable in Releases](https://github.com/backblue/ndemic/releases?page=1)
+2. [Download bot.txt (and tesseract files if you wish) from here](https://github.com/backblue/ndemic/tree/main/data) and put that into a directory called `./data`
+3. Add configuration keys as needed (`DISCORD=`) is required and can be obtained in [discord's developer portal](https://discord.com/developers/applications/). 
+4. Rename the file's extension from `.txt` to `.properties`. 
+5. In `./data`, add a new folder named `temp`. For some features, this folder is required.
+6. Run the executable in a terminal window. The rest of the files will be generated-as needed. 
+
+## 0.6.x-0.7.3
 Compile the executable yourself. **Requires Java 21**
 1. Create your bot, and get it's token from here in [discord's developer portal](https://discord.com/developers/applications/) and keep record of the token.
 2. Clone the repository and navigate to the root directory of the project. Use `mvn clean compile package` to build an executable.
