@@ -7,7 +7,7 @@ Setup this bot to run on your own is dependent on the version.
 4. Rename the file's extension from `.txt` to `.properties`. 
 5. In `./data`, add a new folder named `temp`. This folder is required.
 6. Run the executable in a terminal window. The rest of the files will be generated as needed. 
-7. Highly recommended to enable SQL-based database instead of local files.
+7. Highly recommended to enable SQL-based database instead of local files. This bot will auto-generate schemas as needed.
 
 ## 1.1.1-1.2.0
 1. [Download the latest executable in Releases](https://github.com/backblue/ndemic/releases?page=1)
