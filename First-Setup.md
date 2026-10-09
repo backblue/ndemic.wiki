@@ -1,6 +1,15 @@
-Set up this bot to run on your own is dependent on the version.
+Setup this bot to run on your own is dependent on the version.
 
-## Since 1.1.1
+## Since 1.3
+1. [Download the latest executable in Releases](https://github.com/backblue/ndemic/releases?page=1)
+2. [Download bot.txt (and tesseract files if you wish) from here](https://github.com/backblue/ndemic/tree/main/data) and put that into a directory called `./data`
+3. Add configuration keys as needed (`TOKEN=`) is required and can be obtained in [discord's developer portal](https://discord.com/developers/applications/). 
+4. Rename the file's extension from `.txt` to `.properties`. 
+5. In `./data`, add a new folder named `temp`. This folder is required.
+6. Run the executable in a terminal window. The rest of the files will be generated as needed. 
+7. Highly recommended to enable SQL-based database instead of local files.
+
+## 1.1.1-1.2.0
 1. [Download the latest executable in Releases](https://github.com/backblue/ndemic/releases?page=1)
 2. [Download bot.txt (and tesseract files if you wish) from here](https://github.com/backblue/ndemic/tree/main/data) and put that into a directory called `./data`
 3. Add configuration keys as needed (`DISCORD=`) is required and can be obtained in [discord's developer portal](https://discord.com/developers/applications/). 
